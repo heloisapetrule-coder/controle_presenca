@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f0ff;
+    color: #003366;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #004080;
+}
+
+.formulario {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.formulario input, .formulario button {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #004080;
+}
+
+.formulario button {
+    background-color: #004080;
+    color: white;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #004080;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #004080;
+    color: white;
+}
+
+input[type="text"], input[type="time"] {
+    width: 100%;
+    border: 1px solid #004080;
+    border-radius: 5px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+button, .btn-pdf, .btn-deletar {
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button {
+    background-color: #0066cc;
+    color: white;
+}
+
+.btn-pdf {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    background-color: #0099ff;
+    color: white;
+}
+
+.btn-deletar {
+    background-color: #cc0000;
+    color: white;
+}

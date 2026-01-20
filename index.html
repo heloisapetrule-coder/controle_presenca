@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Controle de Presença</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Controle de Presença - {{ data }}</h1>
+
+        <form method="POST" class="formulario">
+            <input type="text" name="nome" placeholder="Nome" required>
+            <input type="time" name="entrada" required>
+            <input type="time" name="saida" required>
+            <button type="submit">Adicionar</button>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Entrada</th>
+                    <th>Saída</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for r in registros %}
+                <tr>
+                    <form method="POST" action="/editar/{{ r[0] }}">
+                        <td><input type="text" name="nome" value="{{ r[1] }}"></td>
+                        <td><input type="time" name="entrada" value="{{ r[2] }}"></td>
+                        <td><input type="time" name="saida" value="{{ r[3] }}"></td>
+                        <td>
+                            <button type="submit">Salvar</button>
+                            <a href="/deletar/{{ r[0] }}" class="btn-deletar">Deletar</a>
+                        </td>
+                    </form>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <a href="/gerar_pdf" class="btn-pdf">Gerar PDF do dia</a>
+    </div>
+</body>
+</html>
